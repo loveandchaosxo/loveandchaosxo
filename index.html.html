@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Love & Chaos XO — The TikTok Podcast</title>
+  <meta name="description" content="Love & Chaos XO: bite-sized comedy about romance, wreckage, and reality-TV energy.">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --pink:#FF2E63; --violet:#7A36FF; --black:#0F0F14; --yellow:#FFD166; --muted:#9CA3AF;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:Inter,sans-serif;background:var(--black);color:#fff;line-height:1.5}
+    a{color:var(--yellow);text-decoration:none}
+    header{padding:20px;background:rgba(15,15,20,0.9);display:flex;justify-content:space-between;align-items:center;position:sticky;top:0}
+    .logo{font-weight:800;font-size:1.2rem;color:var(--pink)}
+    nav a{margin-left:20px}
+    .hero{padding:60px 20px;text-align:center;background:linear-gradient(135deg,var(--pink),var(--violet))}
+    .hero h1{font-size:2.5rem;margin-bottom:10px}
+    .btn{display:inline-block;background:var(--yellow);color:#000;padding:12px 20px;border-radius:8px;font-weight:700;margin:5px}
+    section{padding:40px 20px;max-width:1000px;margin:auto}
+    h2{color:var(--pink);margin-bottom:20px}
+    .episodes{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+    .card{background:#1a1a22;padding:20px;border-radius:12px}
+    footer{padding:20px;text-align:center;color:var(--muted);border-top:1px solid #222}
+    form input, form textarea{width:100%;padding:10px;margin:10px 0;border-radius:6px;border:none;background:#2a2a33;color:#fff}
+    form button{background:var(--pink);color:#fff;padding:10px 20px;border:none;border-radius:6px;font-weight:700;cursor:pointer}
+    ul{margin:10px 0 20px 20px}
+    .thankyou{background:linear-gradient(135deg,var(--pink),var(--violet));text-align:center;padding:60px 20px}
+    .thankyou h1{font-size:2.5rem;margin-bottom:20px}
+    .thankyou p{max-width:600px;margin:0 auto 20px;font-size:1.2rem}
+    .thankyou a{background:var(--yellow);color:#000;padding:12px 20px;border-radius:8px;font-weight:700;text-decoration:none}
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">LCXO</div>
+  <nav>
+    <a href="#episodes">Episodes</a>
+    <a href="#about">About</a>
+    <a href="#confess">Confess</a>
+    <a href="#subscribe">Subscribe</a>
+    <a href="#vip">VIP</a>
+    <a href="#thankyou">Thank You</a>
+  </nav>
+</header>
+
+<section class="hero" id="top">
+  <h1>Love & Chaos XO</h1>
+  <p>Where romance meets wreckage — a TikTok‑first comedy podcast serving red flags, icks of the week, and chaos confessionals in 60 seconds or less.</p>
+  <a class="btn" href="#episodes">🎧 Listen Now</a>
+  <a class="btn" href="#confess">💌 Send a Confession</a>
+</section>
+
+<section id="episodes">
+  <h2>Latest Episodes</h2>
+  <div class="episodes">
+    <div class="card">
+      <h3>Red Flag or Just Tuesday?</h3>
+      <p>It’s not mixed signals — it’s Morse code for RUN.</p>
+      <p><em>Embed your TikTok video here</em></p>
+    </div>
+    <div class="card">
+      <h3>The Ick of the Week</h3>
+      <p>Plane clappers, this one’s for you.</p>
+      <p><em>Embed your TikTok video here</em></p>
+    </div>
+    <div class="card">
+      <h3>Love in 3 Emojis</h3>
+      <p>💔🍕🚪 — tragedy with toppings.</p>
+      <p><em>Embed your TikTok video here</em></p>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <h2>About the Show</h2>
+  <p><strong>Love & Chaos XO</strong> is your 60‑second escape into the wild world of romance and wreckage. Hosted by <strong>Toune XO</strong>, we roast red flags, crown villains of the week, and turn heartbreak into hilarity. Follow us on TikTok, Instagram, and YouTube at <strong>@loveandchaosxo</strong>.</p>
+</section>
+
+<section id="confess">
+  <h2>Chaos Confessionals</h2>
+  <p>Spill the tea… no names, just the drama. We might feature it in a future episode.</p>
+  <form action="https://formspree.io/f/yourformid" method="POST">
+    <textarea name="confession" placeholder="Your anonymous confession..." required></textarea>
+    <input type="hidden" name="_redirect" value="#thankyou">
+    <button type="submit">Submit Confession</button>
+  </form>
+</section>
+
+<section id="subscribe">
+  <h2>Join the XO Club (Free)</h2>
+  <p>Get the latest episodes, behind‑the‑scenes chaos, and exclusive tea straight to your inbox.</p>
+  <form action="https://YOUR-MAILCHIMP-URL" method="POST">
+    <input type="email" name="EMAIL" placeholder="you@example.com" required>
+    <input type="hidden" name="redirect" value="#thankyou">
+    <button type="submit">Subscribe</button>
+  </form>
+</section>
+
+<section id="vip">
+  <h2>Join the XO VIP Club 💋</h2>
+  <p>Support Love & Chaos XO and unlock exclusive perks — bonus episodes, early access, and behind‑the‑scenes chaos — for just $5/month.</p>
+  <ul>
+    <li>🎧 Bonus podcast episodes</li>
+    <li>⏱ Early access to new content</li>
+    <li>💌 VIP shout‑outs on the show</li>
+  </ul>
+  <a class="btn" href="YOUR-PAYMENT-LINK#thankyou" target="_blank">Subscribe Now</a>
+</section>
+
+<section id="thankyou" class="thankyou">
+  <h1>Welcome to the XO Family 💋</h1>
+  <p>Thanks for joining the chaos! Whether you spilled the tea, signed up for the newsletter, or became a VIP, you’re officially part of the Love & Chaos XO crew.</p>
+  <p>Keep an eye on your inbox — the drama’s coming your way soon.</p>
+  <a href="#top">⬅ Back to Home</a>
+</section>
+
+<footer>
+  © <script>document.write(new Date().getFullYear())</script> Love & Chaos XO — Made with too much tea and not enough sleep.
+</footer>
+
+</body>
+</html>
